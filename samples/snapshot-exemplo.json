@@ -1,0 +1,445 @@
+{
+  "Meta": {
+    "Domain": "corp.local",
+    "CollectedAt": "2026-12-01T12:00:00Z",
+    "Tool": "ADShield 1.0.0",
+    "Note": "Snapshot fictício para demonstração e testes."
+  },
+  "Domain": {
+    "DnsRoot": "corp.local",
+    "DomainMode": "Windows2016Domain",
+    "ForestMode": "Windows2016Forest",
+    "PasswordPolicy": {
+      "MinPasswordLength": 7,
+      "ComplexityEnabled": true,
+      "LockoutThreshold": 0,
+      "PasswordHistoryCount": 24,
+      "MaxPasswordAgeDays": 90
+    }
+  },
+  "Users": [
+    {
+      "SamAccountName": "administrator",
+      "Rid": 500,
+      "Enabled": true,
+      "LastLogonDate": "2026-11-28T09:15:00Z",
+      "PasswordLastSet": "2024-06-01T10:00:00Z",
+      "WhenCreated": "2023-02-01T12:00:00Z",
+      "PasswordNeverExpires": false,
+      "PasswordNotRequired": false,
+      "DoesNotRequirePreAuth": false,
+      "ServicePrincipalNames": [],
+      "AdminCount": 1,
+      "TrustedForDelegation": false,
+      "Description": "Conta interna de administração"
+    },
+    {
+      "SamAccountName": "guest",
+      "Rid": 501,
+      "Enabled": true,
+      "LastLogonDate": null,
+      "PasswordLastSet": null,
+      "WhenCreated": "2019-05-10T12:00:00Z",
+      "PasswordNeverExpires": false,
+      "PasswordNotRequired": false,
+      "DoesNotRequirePreAuth": false,
+      "ServicePrincipalNames": [],
+      "AdminCount": 0,
+      "TrustedForDelegation": false,
+      "Description": "Conta interna de convidado"
+    },
+    {
+      "SamAccountName": "krbtgt",
+      "Rid": 502,
+      "Enabled": false,
+      "LastLogonDate": null,
+      "PasswordLastSet": "2021-03-10T08:00:00Z",
+      "WhenCreated": "2019-05-10T12:00:00Z",
+      "PasswordNeverExpires": false,
+      "PasswordNotRequired": false,
+      "DoesNotRequirePreAuth": false,
+      "ServicePrincipalNames": [],
+      "AdminCount": 1,
+      "TrustedForDelegation": false,
+      "Description": ""
+    },
+    {
+      "SamAccountName": "joao.silva",
+      "Rid": 1105,
+      "Enabled": true,
+      "LastLogonDate": "2026-11-28T09:15:00Z",
+      "PasswordLastSet": "2026-10-01T12:00:00Z",
+      "WhenCreated": "2023-02-01T12:00:00Z",
+      "PasswordNeverExpires": false,
+      "PasswordNotRequired": false,
+      "DoesNotRequirePreAuth": false,
+      "ServicePrincipalNames": [],
+      "AdminCount": 0,
+      "TrustedForDelegation": false,
+      "Description": "Analista de TI"
+    },
+    {
+      "SamAccountName": "maria.souza",
+      "Rid": 1106,
+      "Enabled": true,
+      "LastLogonDate": "2026-11-28T09:15:00Z",
+      "PasswordLastSet": "2026-10-01T12:00:00Z",
+      "WhenCreated": "2023-02-01T12:00:00Z",
+      "PasswordNeverExpires": false,
+      "PasswordNotRequired": false,
+      "DoesNotRequirePreAuth": false,
+      "ServicePrincipalNames": [],
+      "AdminCount": 0,
+      "TrustedForDelegation": false,
+      "Description": "Financeiro"
+    },
+    {
+      "SamAccountName": "carlos.antigo",
+      "Rid": 1107,
+      "Enabled": true,
+      "LastLogonDate": "2026-03-01T14:00:00Z",
+      "PasswordLastSet": "2026-10-01T12:00:00Z",
+      "WhenCreated": "2023-02-01T12:00:00Z",
+      "PasswordNeverExpires": false,
+      "PasswordNotRequired": false,
+      "DoesNotRequirePreAuth": false,
+      "ServicePrincipalNames": [],
+      "AdminCount": 0,
+      "TrustedForDelegation": false,
+      "Description": "Comercial"
+    },
+    {
+      "SamAccountName": "estagiario.2024",
+      "Rid": 1108,
+      "Enabled": true,
+      "LastLogonDate": null,
+      "PasswordLastSet": "2025-01-10T12:00:00Z",
+      "WhenCreated": "2025-01-10T12:00:00Z",
+      "PasswordNeverExpires": false,
+      "PasswordNotRequired": false,
+      "DoesNotRequirePreAuth": false,
+      "ServicePrincipalNames": [],
+      "AdminCount": 0,
+      "TrustedForDelegation": false,
+      "Description": "Estagiário"
+    },
+    {
+      "SamAccountName": "svc.backup",
+      "Rid": 1109,
+      "Enabled": true,
+      "LastLogonDate": "2026-11-28T09:15:00Z",
+      "PasswordLastSet": "2022-01-01T12:00:00Z",
+      "WhenCreated": "2023-02-01T12:00:00Z",
+      "PasswordNeverExpires": true,
+      "PasswordNotRequired": false,
+      "DoesNotRequirePreAuth": false,
+      "ServicePrincipalNames": [
+        "MSSQLSvc/sql01.corp.local:1433"
+      ],
+      "AdminCount": 1,
+      "TrustedForDelegation": false,
+      "Description": "Serviço de backup"
+    },
+    {
+      "SamAccountName": "svc.web",
+      "Rid": 1110,
+      "Enabled": true,
+      "LastLogonDate": "2026-11-28T09:15:00Z",
+      "PasswordLastSet": "2025-06-01T12:00:00Z",
+      "WhenCreated": "2023-02-01T12:00:00Z",
+      "PasswordNeverExpires": true,
+      "PasswordNotRequired": false,
+      "DoesNotRequirePreAuth": false,
+      "ServicePrincipalNames": [
+        "HTTP/web01.corp.local"
+      ],
+      "AdminCount": 0,
+      "TrustedForDelegation": false,
+      "Description": "Pool do IIS"
+    },
+    {
+      "SamAccountName": "ana.pereira",
+      "Rid": 1111,
+      "Enabled": true,
+      "LastLogonDate": "2026-11-28T09:15:00Z",
+      "PasswordLastSet": "2026-10-01T12:00:00Z",
+      "WhenCreated": "2023-02-01T12:00:00Z",
+      "PasswordNeverExpires": false,
+      "PasswordNotRequired": false,
+      "DoesNotRequirePreAuth": true,
+      "ServicePrincipalNames": [],
+      "AdminCount": 0,
+      "TrustedForDelegation": false,
+      "Description": "RH"
+    },
+    {
+      "SamAccountName": "teste.temp",
+      "Rid": 1112,
+      "Enabled": true,
+      "LastLogonDate": "2026-11-28T09:15:00Z",
+      "PasswordLastSet": "2026-10-01T12:00:00Z",
+      "WhenCreated": "2023-02-01T12:00:00Z",
+      "PasswordNeverExpires": false,
+      "PasswordNotRequired": true,
+      "DoesNotRequirePreAuth": false,
+      "ServicePrincipalNames": [],
+      "AdminCount": 0,
+      "TrustedForDelegation": false,
+      "Description": "Conta de teste"
+    },
+    {
+      "SamAccountName": "ex.admin",
+      "Rid": 1113,
+      "Enabled": true,
+      "LastLogonDate": "2026-11-28T09:15:00Z",
+      "PasswordLastSet": "2026-10-01T12:00:00Z",
+      "WhenCreated": "2023-02-01T12:00:00Z",
+      "PasswordNeverExpires": false,
+      "PasswordNotRequired": false,
+      "DoesNotRequirePreAuth": false,
+      "ServicePrincipalNames": [],
+      "AdminCount": 1,
+      "TrustedForDelegation": false,
+      "Description": "Ex-administrador, hoje no suporte"
+    },
+    {
+      "SamAccountName": "pedro.costa",
+      "Rid": 1114,
+      "Enabled": true,
+      "LastLogonDate": "2026-11-28T09:15:00Z",
+      "PasswordLastSet": "2026-10-01T12:00:00Z",
+      "WhenCreated": "2023-02-01T12:00:00Z",
+      "PasswordNeverExpires": false,
+      "PasswordNotRequired": false,
+      "DoesNotRequirePreAuth": false,
+      "ServicePrincipalNames": [],
+      "AdminCount": 0,
+      "TrustedForDelegation": true,
+      "Description": "Desenvolvedor"
+    },
+    {
+      "SamAccountName": "desligado.user",
+      "Rid": 1115,
+      "Enabled": false,
+      "LastLogonDate": "2024-01-10T12:00:00Z",
+      "PasswordLastSet": "2026-10-01T12:00:00Z",
+      "WhenCreated": "2023-02-01T12:00:00Z",
+      "PasswordNeverExpires": true,
+      "PasswordNotRequired": false,
+      "DoesNotRequirePreAuth": false,
+      "ServicePrincipalNames": [],
+      "AdminCount": 0,
+      "TrustedForDelegation": false,
+      "Description": "Desligado em 2024"
+    },
+    {
+      "SamAccountName": "ti.admin1",
+      "Rid": 1121,
+      "Enabled": true,
+      "LastLogonDate": "2026-11-28T09:15:00Z",
+      "PasswordLastSet": "2026-10-01T12:00:00Z",
+      "WhenCreated": "2023-02-01T12:00:00Z",
+      "PasswordNeverExpires": false,
+      "PasswordNotRequired": false,
+      "DoesNotRequirePreAuth": false,
+      "ServicePrincipalNames": [],
+      "AdminCount": 1,
+      "TrustedForDelegation": false,
+      "Description": "Equipe de infraestrutura"
+    },
+    {
+      "SamAccountName": "ti.admin2",
+      "Rid": 1122,
+      "Enabled": true,
+      "LastLogonDate": "2026-11-28T09:15:00Z",
+      "PasswordLastSet": "2026-10-01T12:00:00Z",
+      "WhenCreated": "2023-02-01T12:00:00Z",
+      "PasswordNeverExpires": false,
+      "PasswordNotRequired": false,
+      "DoesNotRequirePreAuth": false,
+      "ServicePrincipalNames": [],
+      "AdminCount": 1,
+      "TrustedForDelegation": false,
+      "Description": "Equipe de infraestrutura"
+    },
+    {
+      "SamAccountName": "ti.admin3",
+      "Rid": 1123,
+      "Enabled": true,
+      "LastLogonDate": "2026-11-28T09:15:00Z",
+      "PasswordLastSet": "2026-10-01T12:00:00Z",
+      "WhenCreated": "2023-02-01T12:00:00Z",
+      "PasswordNeverExpires": false,
+      "PasswordNotRequired": false,
+      "DoesNotRequirePreAuth": false,
+      "ServicePrincipalNames": [],
+      "AdminCount": 1,
+      "TrustedForDelegation": false,
+      "Description": "Equipe de infraestrutura"
+    },
+    {
+      "SamAccountName": "ti.admin4",
+      "Rid": 1124,
+      "Enabled": true,
+      "LastLogonDate": "2026-11-28T09:15:00Z",
+      "PasswordLastSet": "2026-10-01T12:00:00Z",
+      "WhenCreated": "2023-02-01T12:00:00Z",
+      "PasswordNeverExpires": false,
+      "PasswordNotRequired": false,
+      "DoesNotRequirePreAuth": false,
+      "ServicePrincipalNames": [],
+      "AdminCount": 1,
+      "TrustedForDelegation": false,
+      "Description": "Equipe de infraestrutura"
+    },
+    {
+      "SamAccountName": "ti.admin5",
+      "Rid": 1125,
+      "Enabled": true,
+      "LastLogonDate": "2026-11-28T09:15:00Z",
+      "PasswordLastSet": "2026-10-01T12:00:00Z",
+      "WhenCreated": "2023-02-01T12:00:00Z",
+      "PasswordNeverExpires": false,
+      "PasswordNotRequired": false,
+      "DoesNotRequirePreAuth": false,
+      "ServicePrincipalNames": [],
+      "AdminCount": 1,
+      "TrustedForDelegation": false,
+      "Description": "Equipe de infraestrutura"
+    }
+  ],
+  "Computers": [
+    {
+      "Name": "DC01",
+      "Enabled": true,
+      "LastLogonDate": "2026-11-29T08:00:00Z",
+      "OperatingSystem": "Windows Server 2022 Datacenter",
+      "TrustedForDelegation": true,
+      "IsDomainController": true,
+      "LapsPresent": false
+    },
+    {
+      "Name": "SRV-FILE01",
+      "Enabled": true,
+      "LastLogonDate": "2026-11-29T08:00:00Z",
+      "OperatingSystem": "Windows Server 2012 R2 Standard",
+      "TrustedForDelegation": false,
+      "IsDomainController": false,
+      "LapsPresent": true
+    },
+    {
+      "Name": "SRV-APP02",
+      "Enabled": true,
+      "LastLogonDate": "2026-11-29T08:00:00Z",
+      "OperatingSystem": "Windows Server 2019 Standard",
+      "TrustedForDelegation": true,
+      "IsDomainController": false,
+      "LapsPresent": true
+    },
+    {
+      "Name": "WS-001",
+      "Enabled": true,
+      "LastLogonDate": "2026-11-29T08:00:00Z",
+      "OperatingSystem": "Windows 11 Enterprise",
+      "TrustedForDelegation": false,
+      "IsDomainController": false,
+      "LapsPresent": true
+    },
+    {
+      "Name": "WS-002",
+      "Enabled": true,
+      "LastLogonDate": "2026-11-29T08:00:00Z",
+      "OperatingSystem": "Windows 10 Pro",
+      "TrustedForDelegation": false,
+      "IsDomainController": false,
+      "LapsPresent": false
+    },
+    {
+      "Name": "WS-003",
+      "Enabled": true,
+      "LastLogonDate": "2026-05-01T08:00:00Z",
+      "OperatingSystem": "Windows 11 Pro",
+      "TrustedForDelegation": false,
+      "IsDomainController": false,
+      "LapsPresent": true
+    },
+    {
+      "Name": "WS-OLD",
+      "Enabled": false,
+      "LastLogonDate": "2022-01-01T08:00:00Z",
+      "OperatingSystem": "Windows 7 Professional",
+      "TrustedForDelegation": false,
+      "IsDomainController": false,
+      "LapsPresent": false
+    },
+    {
+      "Name": "WS-LTSC",
+      "Enabled": true,
+      "LastLogonDate": "2026-11-29T08:00:00Z",
+      "OperatingSystem": "Windows 10 Enterprise LTSC",
+      "TrustedForDelegation": false,
+      "IsDomainController": false,
+      "LapsPresent": true
+    }
+  ],
+  "PrivilegedGroups": {
+    "Domain Admins": [
+      "administrator",
+      "ti.admin1",
+      "ti.admin2",
+      "ti.admin3",
+      "ti.admin4",
+      "ti.admin5"
+    ],
+    "Enterprise Admins": [
+      "administrator"
+    ],
+    "Schema Admins": [],
+    "Administrators": [
+      "administrator"
+    ],
+    "Account Operators": [],
+    "Backup Operators": [
+      "svc.backup"
+    ],
+    "Server Operators": [],
+    "Print Operators": []
+  },
+  "GPOs": [
+    {
+      "DisplayName": "Default Domain Policy",
+      "Linked": true,
+      "UserVersion": 0,
+      "ComputerVersion": 12,
+      "WhenChanged": "2025-08-01T12:00:00Z"
+    },
+    {
+      "DisplayName": "Default Domain Controllers Policy",
+      "Linked": true,
+      "UserVersion": 0,
+      "ComputerVersion": 4,
+      "WhenChanged": "2025-08-01T12:00:00Z"
+    },
+    {
+      "DisplayName": "Bloqueio USB",
+      "Linked": true,
+      "UserVersion": 0,
+      "ComputerVersion": 5,
+      "WhenChanged": "2026-02-11T12:00:00Z"
+    },
+    {
+      "DisplayName": "Mapeamento de Drives",
+      "Linked": false,
+      "UserVersion": 3,
+      "ComputerVersion": 0,
+      "WhenChanged": "2024-04-02T12:00:00Z"
+    },
+    {
+      "DisplayName": "Teste - nao usar",
+      "Linked": false,
+      "UserVersion": 0,
+      "ComputerVersion": 0,
+      "WhenChanged": "2023-09-15T12:00:00Z"
+    }
+  ]
+}

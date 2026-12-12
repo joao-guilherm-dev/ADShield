@@ -1,0 +1,9 @@
+# Saídas de execução
+relatorio/
+demo/
+testResults.xml
+
+# Snapshots reais têm nomes de contas do domínio: nunca versionar.
+# Só o exemplo fictício entra no repositório.
+*.json
+!samples/snapshot-exemplo.json
